@@ -75,11 +75,5 @@ podman-compose down
 podman-compose up -d
 ```
 
-## 10. Update Git repository
-
-```bash
-git add -A
-git commit -m "Update Zabbix deployment"
-git push
 ```
 
